@@ -1,0 +1,22 @@
+# Config files
+config.json
+credentials.json
+token.json
+.screenz.pid
+.stop_screenz
+
+# Logs
+*.log
+screenz.log
+
+# Build files
+build/
+dist/
+*.spec
+__pycache__/
+*.exe
+
+# Keys
+MC
+MCPublic
+MCPrivate.ppk

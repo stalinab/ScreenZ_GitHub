@@ -1,0 +1,13 @@
+# Dependencias de ScreenZ
+# Instalar con: pip install -r requirements.txt
+
+mss>=9.0.0  # Captura de pantalla multiplataforma (rápida y ligera)
+keyboard>=0.13.5  # Para hotkey global (Ctrl+Shift+Q para detener)
+
+# Google Drive API (opcional - solo si usas subida a la nube)
+google-api-python-client>=2.100.0
+google-auth-httplib2>=0.1.0
+google-auth-oauthlib>=1.0.0
+
+# Para crear .exe
+pyinstaller>=6.0.0
